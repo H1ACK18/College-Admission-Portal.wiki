@@ -1,7 +1,7 @@
 <!-- Custom Sidebar Section -->
 <aside class="sidebar">
     <div class="sidebar-header">
-        <img src="[image](https://github.com/user-attachments/assets/879cbfa5-e2ef-425e-b59b-8bf55665b68d).png" alt="College Logo" class="sidebar-logo">
+        <img src="[image](https://github.com/user-attachments/assets/879cbfa5-e2ef-425e-b59b-8bf55665b68d).jpg" alt="College Logo" class="sidebar-logo">
         <h2>College Hub</h2>
         <p>Your Gateway to a Bright Future</p>
     </div>
