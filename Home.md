@@ -41,8 +41,8 @@ Welcome to the College-Admission-Portal
         <h2>About the System</h2>
         <p>Our College Management System is designed to simplify administrative tasks, making life easier for both students and faculty. From admission processing to fee management, everything is automated for optimal performance.</p>
         <div class="intro-images">
-            <img src="college-campus.jpg" alt="Campus Image" />
-            <img src="students-group.jpg" alt="Student Group" />
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwWDh0Y72atIEvlRqxHmcUu2mk7CvTPsf2MA&s.jpg" alt="Campus Image" />
+            <img src="![image](https://github.com/user-attachments/assets/8f3ab141-f81d-4406-8a71-a3164eec39c1).jpg" alt="Student Group" />
         </div>
     </section>
 
@@ -51,22 +51,22 @@ Welcome to the College-Admission-Portal
         <h2>Our Core Features</h2>
         <div class="service-cards">
             <div class="service-card">
-                <img src="admission-icon.png" alt="Admission Process" />
+                <img src="![image](https://github.com/user-attachments/assets/4c3e8186-d415-4d37-aa63-ec7e331a2bd2).jpg" alt="Admission Process" />
                 <h3>Streamlined Admissions</h3>
                 <p>Automated application processing to save time and reduce errors. Upload documents, track application status, and receive instant updates.</p>
             </div>
             <div class="service-card">
-                <img src="payment-icon.png" alt="Payments" />
+                <img src="![image](https://github.com/user-attachments/assets/246bd67e-51e1-41dc-84bc-8399d3c9b916).jpg" alt="Payments" />
                 <h3>Fee Management</h3>
                 <p>Effortlessly track and manage tuition payments, with instant fee receipts and payment history available in your account.</p>
             </div>
             <div class="service-card">
-                <img src="scholarship-icon.png" alt="Scholarships" />
+                <img src="![image](https://github.com/user-attachments/assets/142006c1-6145-490a-aa28-350c13090fd7).jpg" alt="Scholarships" />
                 <h3>Scholarship Opportunities</h3>
                 <p>Apply for scholarships online and get real-time updates on your application status, eligibility, and award details.</p>
             </div>
             <div class="service-card">
-                <img src="wallet-icon.png" alt="Digital Wallet" />
+                <img src="![image](https://github.com/user-attachments/assets/e74da87e-39b7-499a-8309-7e3384263c72).jpg" alt="Digital Wallet" />
                 <h3>Digital Wallet</h3>
                 <p>Use your virtual wallet to pay fines, late fees, and other college expenses with ease, all in one place.</p>
             </div>
