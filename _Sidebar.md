@@ -1,7 +1,7 @@
 <!-- Custom Sidebar Section -->
 <aside class="sidebar">
     <div class="sidebar-header">
-        <img src="college-logo.png" alt="College Logo" class="sidebar-logo">
+        <img src=""C:\Users\admin\Downloads\images.jpeg"" alt=""C:\Users\admin\Downloads\images.jpeg"" class=""C:\Users\admin\Downloads\images.jpeg"">
         <h2>College Hub</h2>
         <p>Your Gateway to a Bright Future</p>
     </div>
@@ -19,6 +19,6 @@
     <div class="sidebar-info">
         <h3>Our College</h3>
         <p>We take pride in our tradition of excellence in education, research, and community development.</p>
-        <img src="campus-image.jpg" alt="Campus Image" class="sidebar-image">
+        <img src=""C:\Users\admin\Downloads\images (1).jpeg"" alt="Campus Image" class="sidebar-image">
     </div>
 </aside>
