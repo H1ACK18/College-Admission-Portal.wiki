@@ -19,6 +19,6 @@
     <div class="sidebar-info">
         <h3>Our College</h3>
         <p>We take pride in our tradition of excellence in education, research, and community development.</p>
-        <img src=""C:\Users\admin\Downloads\images (1).jpeg"" alt="Campus Image" class="sidebar-image">
+        <img src=""C:\Users\admin\Downloads\images (1).jpeg"" alt=""C:\Users\admin\Downloads\images (1).jpeg"" class=""C:\Users\admin\Downloads\images (1).jpeg"">
     </div>
 </aside>
